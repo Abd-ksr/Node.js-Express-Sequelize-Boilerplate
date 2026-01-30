@@ -1,0 +1,6 @@
+//this setting file tells sequelize-cli where to find the migration configuration file
+const path = require('path');
+
+module.exports = {
+  config: path.resolve('config', 'migrationConfig.js')
+};
